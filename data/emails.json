@@ -1,0 +1,392 @@
+[
+  {
+    "id": "email-001",
+    "from_name": "Marcus Vance",
+    "from_email": "m.vance@example.com",
+    "subject": "no internet since 7am - flat 4b",
+    "body": "Morning, our broadband completely died around 7 this morning. I've restarted the router twice and also unplugged the little white box on the wall (ONT?) for a full minute. The LOS light on the wall box is flashing red continuously. I work from home and have client calls all day so really need this sorted ASAP. Account ref is LF-884920. Postcode is SE15 9ZZ (made up for privacy—actually it's SE15 9AA, flat 4b). Can someone tell me if there's an outage in Peckham or book an engineer today?",
+    "received_at": "2027-03-08T08:14:22Z",
+    "gold": {
+      "category": "connection_fault",
+      "urgency": "high",
+      "account_ref": "LF-884920"
+    }
+  },
+  {
+    "id": "email-002",
+    "from_name": "Arthur Pendelton",
+    "from_email": "arthur.pendelton@example.com",
+    "subject": "A small query regarding our wireless box",
+    "body": "Dear Sir or Madam, I do hope this email finds you well and that I am not troubling you unnecessarily. My wife Margaret and I have enjoyed a very reliable service since your young man fitted the box last autumn. However, since Tuesday evening the television has been unable to find the internet, and the little blue light on the front of the box appears to have turned amber. I did try turning the switch off at the plug socket as my grandson suggested, yet it remains amber. Our reference number is LF-102938. Whenever you have a spare moment, we would be most grateful for your guidance. Kindest regards, Arthur Pendelton.",
+    "received_at": "2027-03-08T09:02:11Z",
+    "gold": {
+      "category": "connection_fault",
+      "urgency": "medium",
+      "account_ref": "LF-102938"
+    }
+  },
+  {
+    "id": "email-003",
+    "from_name": "Chloe Okafor",
+    "from_email": "chloe.okafor@example.com",
+    "subject": "wifi keeps dropping every 20 mins",
+    "body": "Hi team, for the past three days our connection has been cutting out randomly every 20-30 minutes. It drops for about two minutes then comes back on its own. Super frustrating during Teams meetings! Both my laptop on wifi and my partner's desktop on ethernet drop at the exact same time, so it's definitely not just a wifi signal issue in the flat. We haven't moved any cables or changed any settings. Could you run a line test? Cheers, Chloe. (Ref: LF-449102)",
+    "received_at": "2027-03-08T09:47:05Z",
+    "gold": {
+      "category": "connection_fault",
+      "urgency": "medium",
+      "account_ref": "LF-449102"
+    }
+  },
+  {
+    "id": "email-004",
+    "from_name": "Tariq Mahmood",
+    "from_email": "t.mahmood@example.com",
+    "subject": "No service after power cut yesterday",
+    "body": "Hi there was a brief power cut in our building last night around 10pm. Ever since the electricity came back on, our internet hasn't worked at all. The router turns on and shows a solid green wifi light, but my phone says 'connected without internet'. I've done the pinhole reset on the back of the router already and waited 15 mins. Nothing changed. Don't have my account number to hand as I'm emailing from work, but my address is 14B Oakwood Road, E11 9XX. Please help!",
+    "received_at": "2027-03-08T10:15:39Z",
+    "gold": {
+      "category": "connection_fault",
+      "urgency": "high",
+      "account_ref": null
+    }
+  },
+  {
+    "id": "email-005",
+    "from_name": "Samira Patel",
+    "from_email": "spatel@example.com",
+    "subject": "Red light on router + also missing invoice",
+    "body": "Hey, two things please. First, my internet dropped out completely about an hour ago and there's a solid red globe icon on the router. I tried rebooting it and still nothing. Second, while I'm emailing, I never got my February PDF invoice by email—could you resend it for my work expenses? My account is LF-773419. Thanks, Samira.",
+    "received_at": "2027-03-08T11:03:54Z",
+    "gold": {
+      "category": "connection_fault",
+      "urgency": "high",
+      "account_ref": "LF-773419"
+    }
+  },
+  {
+    "id": "email-006",
+    "from_name": "Dan Kowalski",
+    "from_email": "dkowalski@example.com",
+    "subject": "Outage in SW12?",
+    "body": "Any outage in Balham right now? Both my flat and my neighbour downstairs (who is also with you guys) lost connection at 11:30. Checked your status page and it says all green which is clearly wrong. Let me know ETA for a fix please. Account LF-550129.",
+    "received_at": "2027-03-08T11:48:17Z",
+    "gold": {
+      "category": "connection_fault",
+      "urgency": "high",
+      "account_ref": "LF-550129"
+    }
+  },
+  {
+    "id": "email-007",
+    "from_name": "Grace Lin",
+    "from_email": "grace.lin@example.com",
+    "subject": "ONT cable snapped accidentally",
+    "body": "Hi, I'm so sorry but our cleaner accidentally snagged the thin yellow fibre cable running from the wall box to the router while hoovering and the plastic connector snapped clean off. Obviously we have zero internet now. How quickly can an engineer come to re-terminate or replace that patch lead? And will there be a call-out fee? My account ref is LF-662841. Thanks in advance, Grace.",
+    "received_at": "2027-03-08T13:21:08Z",
+    "gold": {
+      "category": "connection_fault",
+      "urgency": "high",
+      "account_ref": "LF-662841"
+    }
+  },
+  {
+    "id": "email-008",
+    "from_name": "Owen Davies",
+    "from_email": "owen.davies@example.com",
+    "subject": "intermitent drops on weekends",
+    "body": "Hi support, just wanted to flag that for the past 3 weekends my broadband has been cutting out in the evenings, usually around 8pm to 10pm. During the week it's completely fine. Is there some maintenance happening or congestion in N16? Not urgent right now as it's working at the moment, just want it looked at before next weekend. Ref LF-339104.",
+    "received_at": "2027-03-08T14:55:42Z",
+    "gold": {
+      "category": "connection_fault",
+      "urgency": "low",
+      "account_ref": "LF-339104"
+    }
+  },
+  {
+    "id": "email-009",
+    "from_name": "Liam Byrne",
+    "from_email": "liam.byrne@example.com",
+    "subject": "Paying for 900Mbps getting 45Mbps??",
+    "body": "Just ran three speed tests on fast.com and speedtest.net and I'm getting 45Mbps down and 12Mbps up! I'm paying for the 900Mbps full fibre package. This is plugged straight into the router with a Cat6 ethernet cable, all other devices disconnected. What is going on? Account number LF-901234. Please fix this or adjust my bill.",
+    "received_at": "2027-03-08T15:30:19Z",
+    "gold": {
+      "category": "slow_speeds",
+      "urgency": "medium",
+      "account_ref": "LF-901234"
+    }
+  },
+  {
+    "id": "email-010",
+    "from_name": "Nadia Benali",
+    "from_email": "n.benali@example.com",
+    "subject": "buffering on 4k netflix and slow uploads",
+    "body": "hi, over the last week our internet feels really sluggish. Netflix keeps buffering in the living room and uploading files to Google Drive takes forever. I did a speed test on my iPad next to the router and it showed 80Mbps down, which is way below our 500Mbps plan. Haven't restarted anything yet, thought I'd check with you first. Account LF-228471.",
+    "received_at": "2027-03-08T16:12:44Z",
+    "gold": {
+      "category": "slow_speeds",
+      "urgency": "low",
+      "account_ref": "LF-228471"
+    }
+  },
+  {
+    "id": "email-011",
+    "from_name": "Ravi Sharma",
+    "from_email": "ravi.sharma@example.com",
+    "subject": "Massive packet loss & high ping every evening",
+    "body": "Evening, my download speed looks okay on paper (~600Mbps) but from 7pm onwards my latency to London servers spikes from 4ms to 140ms with about 8% packet loss. Makes online gaming and VoIP unusable. Attached a note of my traceroute in mind—it looks like the congestion is on your first hop outside the exchange. Account ref LF-418902. Can you escalate to your network team please?",
+    "received_at": "2027-03-08T17:40:03Z",
+    "gold": {
+      "category": "slow_speeds",
+      "urgency": "medium",
+      "account_ref": "LF-418902"
+    }
+  },
+  {
+    "id": "email-012",
+    "from_name": "Hannah Abbott",
+    "from_email": "h.abbott@example.com",
+    "subject": "Slow wifi in bedroom",
+    "body": "Hi there, our broadband is super fast in the lounge right next to the router, around 450Mbps, but in the back bedroom it drops to about 15Mbps and keeps disconnecting. Do you offer any mesh wifi boosters or extenders I can add to my plan? Or should I just buy my own? Thanks, Hannah. Account LF-778231.",
+    "received_at": "2027-03-09T08:45:12Z",
+    "gold": {
+      "category": "slow_speeds",
+      "urgency": "low",
+      "account_ref": "LF-778231"
+    }
+  },
+  {
+    "id": "email-013",
+    "from_name": "Keira Fletcher",
+    "from_email": "keira.f@example.com",
+    "subject": "Charged twice on my Direct Debit!!",
+    "body": "Hello, I just checked my bank statement and you took TWO payments of £38.00 on 5th March! One shows as 'LF-334912' and the other has the exact same reference. Please refund the duplicate payment immediately as this is going to push me into my overdraft. Very annoying. My account ref is LF-334912.",
+    "received_at": "2027-03-09T09:18:30Z",
+    "gold": {
+      "category": "billing",
+      "urgency": "high",
+      "account_ref": "LF-334912"
+    }
+  },
+  {
+    "id": "email-014",
+    "from_name": "Simon Grant",
+    "from_email": "simon.grant@example.com",
+    "subject": "Why did my bill jump from £32 to £54?",
+    "body": "Hi, I got an email saying my next bill is £54 instead of £32. Did my introductory offer expire without anyone warning me? I thought I had 24 months at £32, not 18. Could you confirm my contract end date and whether I can re-contract at a cheaper rate? Account LF-609182.",
+    "received_at": "2027-03-09T10:04:55Z",
+    "gold": {
+      "category": "billing",
+      "urgency": "medium",
+      "account_ref": "LF-609182"
+    }
+  },
+  {
+    "id": "email-015",
+    "from_name": "Fiona McAllister",
+    "from_email": "fiona.mc@example.com",
+    "subject": "VAT invoices for landlord portfolio (4 flats)",
+    "body": "Good morning, I am the landlord for 12-18 Elm Court (Flats 1, 2, 3, and 4) where we have four separate full-fibre lines under your business-lite package. Could you please consolidate the monthly VAT invoices or send individual PDF receipts showing our company name 'Elm Court Holdings Ltd' for the last quarter? Our four refs are LF-110201, LF-110202, LF-110203, and LF-110204. Many thanks, Fiona.",
+    "received_at": "2027-03-09T10:52:16Z",
+    "gold": {
+      "category": "billing",
+      "urgency": "low",
+      "account_ref": "LF-110201"
+    }
+  },
+  {
+    "id": "email-016",
+    "from_name": "Benji Clarke",
+    "from_email": "benji.clarke@example.com",
+    "subject": "Update direct debit details",
+    "body": "Hey, I'm switching my current account to another bank next week and want to update my Direct Debit so I don't miss a payment. Can you send me a link to the portal or do I have to call up? Couldn't find the billing tab in the app on Android. Cheers, Benji (ref LF-847291).",
+    "received_at": "2027-03-09T11:30:04Z",
+    "gold": {
+      "category": "billing",
+      "urgency": "low",
+      "account_ref": "LF-847291"
+    }
+  },
+  {
+    "id": "email-017",
+    "from_name": "Zoe Aldridge",
+    "from_email": "zoe.aldridge@example.com",
+    "subject": "Fwd: Your invoice #99412 is ready",
+    "body": "Hi billing team, forwarding the email below because the £15 'engineer missed appointment' fee shouldn't be on there! Your engineer never buzzed my flat, I was sitting in the living room waiting the whole morning slot. Please remove it.\n\n---------- Forwarded message ---------\nFrom: Billing <billing@example.com>\nSubject: Your invoice #99412 is ready\n\nHi Zoe, your latest bill for account LF-512098 is £47.00 (including £15.00 missed appointment fee). Payment will be taken on 15 March 2027.",
+    "received_at": "2027-03-09T12:15:48Z",
+    "gold": {
+      "category": "billing",
+      "urgency": "medium",
+      "account_ref": "LF-512098"
+    }
+  },
+  {
+    "id": "email-018",
+    "from_name": "Tomás Herrera",
+    "from_email": "tomas.h@example.com",
+    "subject": "Moving flat in April",
+    "body": "Hi! We are moving house on 12th April 2027 from our current flat in Hackney to a new place in Walthamstow (E17 9XX). Do you cover the new building? I'd like to keep our current contract and just transfer the service over if possible. Let me know what notice you need and if there's a moving fee. Account LF-398120.",
+    "received_at": "2027-03-09T13:40:22Z",
+    "gold": {
+      "category": "moving_home",
+      "urgency": "low",
+      "account_ref": "LF-398120"
+    }
+  },
+  {
+    "id": "email-019",
+    "from_name": "Rachel Greenhalgh",
+    "from_email": "r.greenhalgh@example.com",
+    "subject": "Home move + postcode check",
+    "body": "Hello, I'm completing on a house purchase next Friday (19th March) and need to move my broadband urgently. I checked your website postcode checker and it says 'coming soon' for SW18 9ZZ—does that mean I can't transfer my line and have to cancel without paying the early exit fee? Account ref LF-702394. Please advise ASAP.",
+    "received_at": "2027-03-09T14:22:10Z",
+    "gold": {
+      "category": "moving_home",
+      "urgency": "high",
+      "account_ref": "LF-702394"
+    }
+  },
+  {
+    "id": "email-020",
+    "from_name": "Kevin Osei",
+    "from_email": "kevin.osei@example.com",
+    "subject": "Transferring service to new build flat",
+    "body": "Hi, moving into a new build flat near Canary Wharf at the end of the month (30 March). The developer told me the building is pre-wired for full fibre. Can we get the activation booked in for move-in day so I'm not offline? My current account is LF-918273.",
+    "received_at": "2027-03-09T15:09:37Z",
+    "gold": {
+      "category": "moving_home",
+      "urgency": "medium",
+      "account_ref": "LF-918273"
+    }
+  },
+  {
+    "id": "email-021",
+    "from_name": "Elena Rostova",
+    "from_email": "elena.r@example.com",
+    "subject": "Need to delay my home move date",
+    "body": "Hi, I booked a home move transfer last week for 15th March, but our completion date just got pushed back by two weeks to 29th March. Can you push the engineer visit and the disconnection of my old flat back to the 29th as well? Don't want to be cut off early! Account ref LF-482910.",
+    "received_at": "2027-03-09T16:45:01Z",
+    "gold": {
+      "category": "moving_home",
+      "urgency": "medium",
+      "account_ref": "LF-482910"
+    }
+  },
+  {
+    "id": "email-022",
+    "from_name": "Gareth Pugh",
+    "from_email": "gareth.pugh@example.com",
+    "subject": "Cancel my broadband please",
+    "body": "Hi, my contract ends next month (10 April 2027) and I would like to give my 30 days' notice to cancel. I'm moving abroad for a year so don't need a new deal or retention offer, thanks. Please confirm the final billing date and where I should send the router back to. Account ref LF-654321.",
+    "received_at": "2027-03-10T08:30:14Z",
+    "gold": {
+      "category": "cancellation",
+      "urgency": "medium",
+      "account_ref": "LF-654321"
+    }
+  },
+  {
+    "id": "email-023",
+    "from_name": "Priya Nair",
+    "from_email": "priya.nair@example.com",
+    "subject": "Thinking of leaving - can you match £28/mo?",
+    "body": "Hi there, I'm out of contract now and a rival fibre provider is offering 500Mbps in my building for £28 a month. I've been happy with your service so would rather not switch and deal with another install, but I'm currently paying £42! Is there any chance you can match or get close to £28 on a new 12-month term? Account LF-293847.",
+    "received_at": "2027-03-10T09:14:52Z",
+    "gold": {
+      "category": "cancellation",
+      "urgency": "low",
+      "account_ref": "LF-293847"
+    }
+  },
+  {
+    "id": "email-024",
+    "from_name": "Matt Hollis",
+    "from_email": "matt.hollis@example.com",
+    "subject": "Cancelling within 14-day cooling off period",
+    "body": "Hello, I signed up online 6 days ago and had the line installed yesterday, so I am within my 14-day cooling-off period. Unfortunately my flatmate also ordered broadband with another company by mistake, so we need to cancel this account. Please confirm cancellation with no exit fees and send a prepaid label for the router. Ref LF-819203.",
+    "received_at": "2027-03-10T10:02:38Z",
+    "gold": {
+      "category": "cancellation",
+      "urgency": "medium",
+      "account_ref": "LF-819203"
+    }
+  },
+  {
+    "id": "email-025",
+    "from_name": "Sofia Mendes",
+    "from_email": "sofia.mendes@example.com",
+    "subject": "Reschedule installation appointment",
+    "body": "Hi, I have an engineer booked to install full fibre this Friday 12th March between 8am and 1pm. Something came up at work and I won't be home until 3pm. Can I move it to the afternoon slot or to Monday 15th March morning instead? Thanks! Order/Account ref LF-741852.",
+    "received_at": "2027-03-10T11:20:09Z",
+    "gold": {
+      "category": "installation",
+      "urgency": "medium",
+      "account_ref": "LF-741852"
+    }
+  },
+  {
+    "id": "email-026",
+    "from_name": "Jordan Blake",
+    "from_email": "jordan.blake@example.com",
+    "subject": "What do I need ready for install day?",
+    "body": "Hey, my installation is booked for next Tuesday. Just checking if the engineer drills through the outside wall and whether I need written permission from my landlord before they arrive? Also roughly how long does the install take? First time getting full fibre so not sure what to expect. Cheers, Jordan.",
+    "received_at": "2027-03-10T12:48:27Z",
+    "gold": {
+      "category": "installation",
+      "urgency": "low",
+      "account_ref": null
+    }
+  },
+  {
+    "id": "email-027",
+    "from_name": "Amina Yusuf",
+    "from_email": "amina.y@example.com",
+    "subject": "Engineer never showed up this morning",
+    "body": "Hi, I booked a morning installation slot (8am-1pm) for today and took a day off work specifically for this. It's now 1:20pm, nobody has arrived, and I haven't had a text or call. Can someone check where the engineer is and get me rebooked immediately? Account ref LF-963258.",
+    "received_at": "2027-03-10T13:25:41Z",
+    "gold": {
+      "category": "installation",
+      "urgency": "high",
+      "account_ref": "LF-963258"
+    }
+  },
+  {
+    "id": "email-028",
+    "from_name": "Derek Vance",
+    "from_email": "derek.v@example.com",
+    "subject": "FORMAL COMPLAINT - 9 days offline and ZERO help",
+    "body": "This is completely unacceptable. I have now been without internet for NINE DAYS and have called your support line four times, been promised a callback twice, and nobody has rung me back. I am losing money every single day I cannot work from home. I want this logged as a formal complaint, escalated to a manager today, and I expect automatic compensation plus a full month's refund immediately. If this isn't resolved by Friday I am going straight to the Ombudsman. Account LF-159753.",
+    "received_at": "2027-03-10T14:11:05Z",
+    "gold": {
+      "category": "complaint",
+      "urgency": "high",
+      "account_ref": "LF-159753"
+    }
+  },
+  {
+    "id": "email-029",
+    "from_name": "Claire Bennett",
+    "from_email": "claire.b@example.com",
+    "subject": "Complaint about rude engineer & mess left behind",
+    "body": "Hello, I want to make a complaint about the engineer who visited my flat yesterday to install the fibre box. Not only was he dismissive when I asked where the cable would run, he left plaster dust and bits of clipped cable all over my hallway carpet without offering to clean up or even mentioning it. The broadband itself works fine, thankfully, so this isn't a technical fault—just appalling service. Account LF-357951.",
+    "received_at": "2027-03-10T15:50:33Z",
+    "gold": {
+      "category": "complaint",
+      "urgency": "medium",
+      "account_ref": "LF-357951"
+    }
+  },
+  {
+    "id": "email-030",
+    "from_name": "SEO Boost Pro",
+    "from_email": "growth@example.com",
+    "subject": "Get your broadband website to #1 on Google in 30 days!",
+    "body": "Hi there! I noticed your London broadband website isn't ranking on page 1 for several high-intent local keywords. We specialise in link building and AI-driven SEO for UK telecoms brands and can double your organic traffic in 90 days guaranteed. Do you have 10 minutes on Thursday for a quick Zoom demo? Best, Alex from SEO Boost Pro.",
+    "received_at": "2027-03-10T16:40:18Z",
+    "gold": {
+      "category": "other",
+      "urgency": "low",
+      "account_ref": null
+    }
+  }
+]

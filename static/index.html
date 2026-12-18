@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inbox triage · review</title>
+<style>
+  :root { --green:#17AB33; --plum:#2E0F4F; --ink:#2b2433; --muted:#6b6375; --line:#e6e2ea; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--ink); background:var(--green); }
+  header { display:flex; align-items:center; justify-content:space-between; padding:14px 24px; color:#fff; }
+  header h1 { font-size:18px; margin:0; font-weight:600; }
+  header .who { font-size:13px; opacity:.9; }
+  .stats { display:flex; gap:10px; padding:0 24px 14px; }
+  .stat { background:rgba(255,255,255,.16); color:#fff; border-radius:8px; padding:8px 14px; font-size:13px; }
+  .stat b { display:block; font-size:20px; }
+  main { display:grid; grid-template-columns:minmax(300px,380px) 1fr; gap:16px; padding:0 24px 24px; height:calc(100vh - 150px); }
+  .panel { background:#fff; border-radius:12px; overflow:auto; }
+  .row { padding:12px 16px; border-bottom:1px solid var(--line); cursor:pointer; }
+  .row:hover, .row.on { background:#f3fbf4; }
+  .row.done { opacity:.55; }
+  .row .subj { font-weight:600; font-size:14px; margin:2px 0; }
+  .row .sum { font-size:13px; color:var(--muted); }
+  .chip { display:inline-block; font-size:11px; font-weight:600; padding:2px 8px; border-radius:999px; margin-right:4px; }
+  .u-high { background:#fde8e8; color:#a12020; } .u-medium { background:#fff4d6; color:#7a5600; } .u-low { background:#eaf6ec; color:#1d6b2c; }
+  .cat { background:#efe9f5; color:var(--plum); }
+  .ok { background:var(--green); color:#fff; }
+  #detail { padding:20px 24px; }
+  #detail h2 { margin:6px 0 2px; font-size:18px; }
+  .meta { font-size:13px; color:var(--muted); margin-bottom:12px; }
+  .original { white-space:pre-wrap; background:#faf9fb; border:1px solid var(--line); border-radius:8px; padding:12px; font-size:14px; }
+  .why { font-size:13px; color:var(--muted); margin:10px 0; }
+  .ask { font-size:13px; margin:6px 0 12px; }
+  textarea { width:100%; min-height:180px; font:inherit; border:1px solid var(--line); border-radius:8px; padding:12px; }
+  .actions { display:flex; gap:10px; align-items:center; margin-top:10px; }
+  button { background:var(--plum); color:#fff; border:0; border-radius:8px; padding:10px 18px; font:inherit; font-weight:600; cursor:pointer; }
+  .note { font-size:12px; color:var(--muted); }
+  @media (max-width: 900px) { main { grid-template-columns:1fr; height:auto; } #list { max-height:45vh; } header { flex-wrap:wrap; gap:4px; } }
+</style>
+</head>
+<body>
+<header><h1>Customer inbox · triaged by the agent, approved by you</h1><span class="who" id="who"></span></header>
+<div class="stats" id="stats"></div>
+<main>
+  <div class="panel" id="list"><p class="note">Loading…</p></div>
+  <div class="panel" id="detail"><p class="note">Choose an email.</p></div>
+</main>
+<script>
+let items = [], current = null;
+const esc = s => (s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const label = c => c.replace(/_/g, " ");
+async function load() {
+  const r = await fetch("/api/items"); const d = await r.json();
+  items = d.items; document.getElementById("who").textContent = d.me;
+  const high = items.filter(i => i.urgency === "high" && !i.approved).length;
+  const done = items.filter(i => i.approved).length;
+  document.getElementById("stats").innerHTML =
+    `<div class="stat"><b>${items.length}</b>triaged</div><div class="stat"><b>${high}</b>urgent, waiting</div><div class="stat"><b>${done}</b>approved</div>`;
+  document.getElementById("list").innerHTML = items.map((i, n) => `
+    <div class="row ${i.approved ? "done" : ""} ${current === i.gmail_id ? "on" : ""}" data-n="${n}">
+      <span class="chip u-${i.urgency}">${i.urgency}</span><span class="chip cat">${label(i.category)}</span>${i.approved ? '<span class="chip ok">approved</span>' : ""}
+      <div class="subj">${esc(i.subject)}</div><div class="sum">${esc(i.summary)}</div>
+    </div>`).join("");
+  document.querySelectorAll(".row").forEach(el => el.onclick = () => show(items[el.dataset.n]));
+}
+function show(i) {
+  current = i.gmail_id;
+  document.querySelectorAll(".row").forEach(el => el.classList.toggle("on", items[el.dataset.n].gmail_id === current));
+  document.getElementById("detail").innerHTML = `
+    <span class="chip u-${i.urgency}">${i.urgency}</span><span class="chip cat">${label(i.category)}</span>${i.needs_human ? '<span class="chip u-medium">needs a person</span>' : ""}
+    <h2>${esc(i.subject)}</h2>
+    <div class="meta">${esc(i.from)}${i.account_ref ? " · account " + esc(i.account_ref) : ""}</div>
+    <div class="original">${esc(i.body)}</div>
+    <div class="why"><b>Why:</b> ${esc(i.reason)}</div>
+    ${i.missing_info.length ? `<div class="ask"><b>Ask for:</b> ${i.missing_info.map(esc).join(", ")}</div>` : ""}
+    <label class="note">Draft reply (saved in Gmail drafts, not sent)</label>
+    <textarea id="draft">${esc(i.draft_reply)}</textarea>
+    <div class="actions"><button id="approve">${i.approved ? "Save changes" : "Approve draft"}</button><span class="note" id="msg"></span></div>`;
+  if (innerWidth <= 900 && event) document.getElementById("detail").scrollIntoView({behavior:"smooth"});
+  document.getElementById("approve").onclick = async () => {
+    const text = document.getElementById("draft").value;
+    const r = await fetch(`/api/approve/${i.gmail_id}`, {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({text})});
+    document.getElementById("msg").textContent = r.ok ? "Approved. The draft is ready in Gmail." : "Couldn't save. Try again.";
+    if (r.ok) { i.draft_reply = text; await load(); }
+  };
+}
+load();
+</script>
+</body>
+</html>
